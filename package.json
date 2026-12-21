@@ -1,0 +1,16 @@
+{
+  "name": "tasklane",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-file to-do list web app built with Firebase Authentication and Cloud Firestore.",
+  "scripts": {
+    "test:static": "node --test tests/static.test.js",
+    "test:rules": "npx --yes firebase-tools@13 emulators:exec --only firestore --project demo-tasklane \"node --test tests/rules.test.js\"",
+    "test": "npm run test:static && npm run test:rules"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^3.0.4",
+    "firebase": "^10.14.1"
+  }
+}
