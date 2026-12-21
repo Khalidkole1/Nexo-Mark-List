@@ -1,4 +1,4 @@
-# Tasklane
+NEXORA to-do list
 
 A to-do list web app with lists, tasks, due dates, drag-and-drop ordering, social sign-in and dark mode. The whole front end is a single file, `public/index.html`, backed by Firebase.
 
