@@ -2,9 +2,8 @@ NEXORA to-do list
 
 A to-do list web app with lists, tasks, due dates, drag-and-drop ordering, social sign-in and dark mode. The whole front end is a single file, `public/index.html`, backed by Firebase.
 
-- **Live application:** `<ADD LIVE HTTPS URL AFTER DEPLOYING>`
-- **Repository:** `<ADD GITHUB REPOSITORY URL>`
-- **Hosting:** Firebase Hosting (HTTPS)
+- Live application: `<https://nexoramarklist.netlify.app>`
+- Repository: `<github.com/Khalidkole1/Nexo-Mark-List>`
 
 ## What it does
 Users create an account, organise tasks into lists, set due dates, reorder tasks, filter them and track progress on a dashboard. Data syncs live through Cloud Firestore and each user can only access their own data.
@@ -18,10 +17,10 @@ Users create an account, organise tasks into lists, set due dates, reorder tasks
 - Reordering by drag and drop (desktop) and Move up/down buttons (keyboard and touch); order is saved
 - Filters: All, Open, Done, with live counts; Clear completed with confirmation
 - Dashboard statistics and per-list progress
-- **List sharing** by email with View-only or Edit permission; owners can see, change and revoke access; invitees accept or decline; shared lists sync live and show the owner's details
-- **Advanced tasks (Phase 1, partial):** priority levels (Low/Medium/High/Urgent) with badges, filter and sort; subtasks with progress; recurring tasks (daily, weekly, monthly, yearly, custom) that create the next occurrence once; categories and tags; instant search by title, notes, category, tags, date, priority and status
-- **Sign-in screen:** official-style Google and GitHub logos on their buttons, password show/hide, Remember me (local vs session persistence), animated slide between Log in and Create account (respects reduced motion), loading states and protection against double submission
-- **Onboarding tutorial:** 9-step interactive tutorial shown automatically after a first sign-up, with Back/Next/Skip, progress, keyboard arrows and Escape, saved to the user's account (`tutorialDone`) and replayable from the sidebar
+- List sharing by email with View-only or Edit permission; owners can see, change and revoke access; invitees accept or decline; shared lists sync live and show the owner's details
+- Advanced tasks (Phase 1, partial): priority levels (Low/Medium/High/Urgent) with badges, filter and sort; subtasks with progress; recurring tasks (daily, weekly, monthly, yearly, custom) that create the next occurrence once; categories and tags; instant search by title, notes, category, tags, date, priority and status
+- Sign-in screen: official-style Google and GitHub logos on their buttons, password show/hide, Remember me (local vs session persistence), animated slide between Log in and Create account (respects reduced motion), loading states and protection against double submission
+- Onboarding tutorial: 9-step interactive tutorial shown automatically after a first sign-up, with Back/Next/Skip, progress, keyboard arrows and Escape, saved to the user's account (`tutorialDone`) and replayable from the sidebar
 - Light and dark theme (follows device setting first, then remembers the choice)
 - Responsive layout, confirmation dialogs, toasts, loading and error states
 - Accessibility work: skip link, labelled controls, keyboard operation, visible focus, contrast adjustments
@@ -41,7 +40,7 @@ None are required. The Firebase web config in `public/index.html` (`apiKey`, `pr
 To use your own project, replace the `firebaseConfig` object in `public/index.html` and the project id in `.firebaserc`.
 
 ## Local setup
-1. Create a Firebase project; enable **Authentication** (Email/Password, Google, GitHub) and create a **Firestore** database.
+1. Create a Firebase project; enable Authentication (Email/Password, Google, GitHub) and create a **Firestore** database.
 2. Add `localhost` and `127.0.0.1` under Authentication > Settings > Authorized domains.
 3. Publish `firestore.rules` (Firestore > Rules, or `firebase deploy --only firestore:rules`).
 4. Open `public/index.html` with VS Code Live Server (or run `npx serve public`).
